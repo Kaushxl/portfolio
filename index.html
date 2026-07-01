@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Arnav Kaushal (VoidSec) - Information Security Graduate & Aspiring SOC Analyst. Specializing in threat detection, vulnerability assessment, and security automation.">
+    <meta name="keywords" content="Arnav Kaushal, VoidSec, Cybersecurity Portfolio, SOC Analyst, Blue Team, Threat Detection, Penetration Testing, India">
+    <meta property="og:title" content="Arnav Kaushal | Cyber Security Engineer & SOC Analyst">
+    <meta property="og:description" content="Explore defensive security projects, incident detection capabilities, and technical certifications.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://arnavkx.com">
+    <title>Arnav Kaushal | VoidSec - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="loader-wrapper" id="loader">
+        <div class="loader-content">
+            <div class="loader-terminal">
+                <span class="term-accent">voidsec@arnavkx:~$</span> initialization_sequence...
+            </div>
+            <div class="loader-bar"><div class="loader-progress"></div></div>
+        </div>
+    </div>
+
+    <div class="mouse-glow" id="mouseGlow"></div>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>VoidSec<span class="logo-bracket">/&gt;</span>
+            </a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#education" class="nav-link">Timeline</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="grid-overlay"></div>
+            <div class="hero-container">
+                <div class="hero-info">
+                    <div class="status-badge">
+                        <span class="pulse-dot"></span> Ready For Full-Time Opportunities
+                    </div>
+                    <h1 class="hero-title">Arnav Kaushal</h1>
+                    <div class="typewriter-container">
+                        <span class="term-accent">&gt; </span><span id="typewriter" class="typewriter-text"></span><span class="cursor">|</span>
+                    </div>
+                    <p class="hero-summary">
+                        Information Security graduate with hands-on experience in network security, vulnerability assessment, security monitoring, and Python-based security automation. Passionate about defending systems, analyzing threats, and continuously learning through practical cybersecurity labs.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="assets/resume/resume.pdf" download class="btn btn-primary">Download Resume</a>
+                        <a href="#projects" class="btn btn-secondary">View Projects</a>
+                        <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="https://github.com/kaushxl" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub">GH</a>
+                        <a href="https://linkedin.com/in/arnavkaushxl" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">LN</a>
+                        <a href="mailto:arnavkaushal91@gmail.com" class="social-icon" aria-label="Email">EM</a>
+                        <a href="https://arnavkx.com" class="social-icon" aria-label="Portfolio">WS</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="profile-card">
+                        <div class="card-inner">
+                            <div class="avatar-placeholder">
+                                <div class="shield-icon">🛡️</div>
+                            </div>
+                            <div class="metrics-grid">
+                                <div class="metric-box">
+                                    <span class="metric-num" data-target="45">0</span><span>+</span>
+                                    <p class="metric-label">Lab Rooms Solved</p>
+                                </div>
+                                <div class="metric-box">
+                                    <span class="metric-num" data-target="4">0</span>
+                                    <p class="metric-label">Defensive Frameworks</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section scroll-reveal">
+            <div class="section-container">
+                <h2 class="section-heading"><span>01.</span> About Mission</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>Driven by an analytical approach to infrastructure defense, my foundational expertise lies within the intersection of systems architecture and algorithmic security detection patterns. Holding a specialized Honours degree in Information Security, I treat engineering environments not just as platforms, but as critical attack surfaces requiring continuous integrity verification.</p>
+                        <p>My operations focus heavily on defensive systems—configuring Security Information and Event Management pipelines, decoding low-level network traffic patterns, and translating forensic system telemetry into structured remediation playbooks. Through thousands of operational hours logged across real-world environments and interactive training ranges like TryHackMe, I focus on transforming ambiguous alerts into structured root-cause analysis.</p>
+                    </div>
+                    <div class="about-focus-cards">
+                        <div class="focus-card">
+                            <h3>SOC Operations & Monitoring</h3>
+                            <p>Aggregating event logs, recognizing correlation anomalies, and building custom telemetry visualizations to drastically reduce Mean Time to Detect (MTTD).</p>
+                        </div>
+                        <div class="focus-card">
+                            <h3>Network & Architecture Defense</h3>
+                            <p>Deep packet analysis via Wireshark/TShark, firewall matrix audits, and setting continuous validation controls across multi-tiered topologies.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="timeline-section scroll-reveal">
+            <div class="section-container">
+                <h2 class="section-heading"><span>02.</span> Professional Timeline</h2>
+                <div class="timeline-wrapper">
+                    <div class="timeline-track"></div>
+                    
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="time-tag">2022 - Present</span>
+                            <h3>B.E. Computer Science Engineering</h3>
+                            <h4>Information Security (Honours)</h4>
+                            <p class="institution">Chandigarh University</p>
+                            <div class="score-badge">CGPA: 6.88</div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="time-tag">Training Phase</span>
+                            <h3>CompTIA Security+ & Vendor Paths</h3>
+                            <p>Rigorous, self-directed curriculum focusing on risk governance, asset architecture mitigation strategies, cryptographic standards, and enterprise compliance architectures.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="time-tag">Intermediate</span>
+                            <h3>Senior Secondary Schooling</h3>
+                            <p class="institution">Army Public School</p>
+                            <div class="score-badge">Score: 80.8%</div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="time-tag">Matriculation</span>
+                            <h3>Secondary Schooling</h3>
+                            <p class="institution">Army Public School</p>
+                            <div class="score-badge">Score: 72.8%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="section-container">
+                <h2 class="section-heading"><span>03.</span> Toolchain & Competencies</h2>
+                <div class="skills-grid">
+                    <div class="skill-category-card">
+                        <h3>Languages</h3>
+                        <div class="skill-tags">
+                            <span class="tag">Python</span><span class="tag">SQL</span><span class="tag">JavaScript</span>
+                            <span class="tag">C++</span><span class="tag">HTML5/CSS3</span><span class="tag">LaTeX</span>
+                        </div>
+                    </div>
+                    <div class="skill-category-card">
+                        <h3>Security & Analysis Tools</h3>
+                        <div class="skill-tags">
+                            <span class="tag">Nmap</span><span class="tag">Wireshark</span><span class="tag">Burp Suite</span>
+                            <span class="tag">Metasploit</span><span class="tag">Netcat</span><span class="tag">TryHackMe</span><span class="tag">Hack The Box</span>
+                        </div>
+                    </div>
+                    <div class="skill-category-card">
+                        <h3>Operating Systems</h3>
+                        <div class="skill-tags">
+                            <span class="tag">Kali Linux</span><span class="tag">Ubuntu Desktop/Server</span>
+                            <span class="tag">Windows Enterprise</span><span class="tag">Linux Command Line Master</span>
+                        </div>
+                    </div>
+                    <div class="skill-category-card">
+                        <h3>Defense Methodologies</h3>
+                        <div class="skill-tags">
+                            <span class="tag">Network Scanning</span><span class="tag">Vulnerability Assessment</span>
+                            <span class="tag">Log Monitoring</span><span class="tag">OSINT Gathering</span><span class="tag">Incident Detection</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="section-container">
+                <h2 class="section-heading"><span>04.</span> Proof of Engineering</h2>
+                
+                <div class="filter-wrapper">
+                    <button class="filter-btn active" data-filter="all">All Systems</button>
+                    <button class="filter-btn" data-filter="sec">Security Engineering</button>
+                    <button class="filter-btn" data-filter="auto">Automation & Data</button>
+                </div>
+
+                <div class="projects-grid">
+                    <div class="project-card" data-category="sec">
+                        <div class="project-header">
+                            <div class="project-folder">📁</div>
+                            <div class="project-links">
+                                <a href="https://github.com/kaushxl" target="_blank" rel="noopener" aria-label="Source Code">GH</a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Digital Forensic Investigation System</h3>
+                        <p class="project-desc">Integrated digital forensic investigation framework offering automated evidence acquisition and tracking pipeline execution. Implements data integrity checking using SHA-256 validation schemes throughout raw state extractions.</p>
+                        <div class="project-tech">
+                            <span>TSK</span><span>Volatility</span><span>TShark</span><span>dcfldd</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="sec">
+                        <div class="project-header">
+                            <div class="project-folder">📁</div>
+                            <div class="project-links">
+                                <a href="https://github.com/kaushxl" target="_blank" rel="noopener" aria-label="Source Code">GH</a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Smart Email Classifier</h3>
+                        <p class="project-desc">Adaptive enterprise classification engine utilizing Machine Learning models alongside Natural Language Processing routines. Evaluates DNS infrastructure layers via programmatic validation of SPF records, DKIM values, and DMARC enforcement statuses.</p>
+                        <div class="project-tech">
+                            <span>Machine Learning</span><span>NLP</span><span>DNS Sec</span><span>Python</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="auto">
+                        <div class="project-header">
+                            <div class="project-folder">📁</div>
+                            <div class="project-links">
+                                <a href="https://github.com/kaushxl" target="_blank" rel="noopener" aria-label="Source Code">GH</a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Air Quality Prediction & Monitoring</h3>
+                        <p class="project-desc">Asynchronous multi-threaded telemetry suite processing localized climatic inputs through external API channels. Provides instant calculations, visual mapping components via data charts, and thresholds tracking matrix indices.</p>
+                        <div class="project-tech">
+                            <span>Python</span><span>Chart.js</span><span>OpenWeather API</span><span>JS</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="auto">
+                        <div class="project-header">
+                            <div class="project-folder">📁</div>
+                            <div class="project-links">
+                                <a href="https://github.com/kaushxl" target="_blank" rel="noopener" aria-label="Source Code">GH</a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">OCR-Based CAPTCHA Solver</h3>
+                        <p class="project-desc">Automated UI authentication integration executing programmatic matrix element queries. Intercepts structural identity obstacles using advanced preprocessing pipelines via localized optical character recognition modules.</p>
+                        <div class="project-tech">
+                            <span>Selenium</span><span>Tesseract OCR</span><span>Python</span><span>Image Processing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="certifications" class="certs-section scroll-reveal">
+            <div class="section-container">
+                <h2 class="section-heading"><span>05.</span> Verified Specializations</h2>
+                <div class="certs-grid">
+                    <div class="cert-item">
+                        <div class="cert-badge">🎖️</div>
+                        <div class="cert-info">
+                            <h3>Google Cybersecurity Professional</h3>
+                            <p>Hands-on validation of network architecture controls, security information log mapping configurations, foundational system compliance rules, and automated asset scripting architectures.</p>
+                        </div>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-badge">🎖️</div>
+                        <div class="cert-info">
+                            <h3>Cisco SOC Analyst Path</h3>
+                            <p>Practical focus verification mapping threat mitigation techniques, deep transactional packet extraction rules, alert prioritization frameworks, and enterprise routing defense mechanisms.</p>
+                        </div>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-badge">🎖️</div>
+                        <div class="cert-info">
+                            <h3>IBM Cybersecurity Analyst</h3>
+                            <p>Practical validation targeting incident containment procedures, malware structural behaviors, SIEM environment correlation configurations, and dynamic intelligence generation.</p>
+                        </div>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-badge">🎖️</div>
+                        <div class="cert-info">
+                            <h3>Gen AI for Fraud Detection</h3>
+                            <p>Designing modern validation parameters using anomaly identification parsing engines, deep contextual network generation matrices, and automated transactional threat classification systems.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="section-container">
+                <h2 class="section-heading"><span>06.</span> Establish Connection</h2>
+                <div class="contact-grid">
+                    <div class="contact-details">
+                        <h3>Secure Channel Protocol</h3>
+                        <p>Whether exploring full-time deployment options, operational infrastructure collaboration, or architectural verification needs, drop a transmission message over the secure socket interface.</p>
+                        <div class="info-list">
+                            <div class="info-item"><span>Endpoint Location:</span> Mohali, Punjab, India</div>
+                            <div class="info-item"><span>Direct Routing Link:</span> arnavkaushal91@gmail.com</div>
+                        </div>
+                    </div>
+                    <div class="contact-form-wrapper">
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Operator Identity (Name)</label>
+                                <input type="text" id="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Return Route Target (Email)</label>
+                                <input type="email" id="email" required placeholder="operator@domain.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Transmission Data Payload</label>
+                                <textarea id="message" rows="5" required placeholder="Type your message here..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Send Transmission</button>
+                        </form>
+                        <div id="formFeedback" class="form-feedback"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="brand-text">VoidSec</span>
+                <p class="footer-quote">"Securing Systems. Detecting Threats. Learning Every Day."</p>
+            </div>
+            <div class="footer-links">
+                <a href="#home">Back to Root</a>
+                <a href="#about">About</a>
+                <a href="#projects">Engineering Proofs</a>
+                <a href="#contact">Connection Endpoint</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 VoidSec / Arnav Kaushal. All Rights Retained. Operations Logged.</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Return to Top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
